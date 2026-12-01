@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <meta charset="utf-8">
 <title>مراجعة علوم الحديث</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -149,6 +149,48 @@ mark{background:var(--mark);color:var(--mark-ink);padding:0 .15em;border-radius:
 .confirm .row{display:flex;gap:8px}
 .loading{padding:40px 0;text-align:center;color:var(--muted)}
 
+
+/* final exam */
+.examcard{display:grid;gap:6px;width:100%;margin-top:26px;padding:18px 16px;border-radius:18px;background:var(--ink);color:var(--bg);text-align:start}
+.examcard small{opacity:.75;font-size:.8rem}
+.examcard b{font-family:var(--read);font-size:1.3rem;line-height:1.4}
+.examcard .row{display:flex;gap:14px;flex-wrap:wrap;font-size:.85rem;opacity:.9}
+.examcard .go{margin-top:6px;align-self:start;background:var(--bg);color:var(--ink);border-radius:10px;padding:8px 14px;font-weight:700;font-size:.9rem}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:grid;gap:12px}
+.panel h2{font-family:var(--read);font-size:1.4rem;margin:0}
+.panel ul{margin:0;padding-inline-start:1.2em;line-height:1.9}
+.marks{width:100%;border-collapse:collapse;font-size:.92rem}
+.marks td{padding:7px 4px;border-bottom:1px solid var(--line)}
+.marks td:last-child{text-align:end;font-variant-numeric:tabular-nums;font-weight:600}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 10px;border-radius:10px;background:var(--accent-soft);color:var(--accent);font-size:.95rem}
+.timer.low{background:var(--warn-bg);color:var(--warn)}
+.secnav{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px}
+.secnav button{flex:none;min-width:44px;height:40px;border-radius:10px;background:var(--surface);border:1px solid var(--line);font-weight:700;font-variant-numeric:tabular-nums;padding:0 10px}
+.secnav button.cur{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.secnav button.full{border-color:var(--accent)}
+.sechead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:10px}
+.sechead h2{font-family:var(--read);font-size:1.35rem;margin:0}
+.sechead span{color:var(--muted);font-size:.85rem}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:grid;gap:10px;margin-bottom:12px}
+.item .lab{display:flex;justify-content:space-between;gap:8px;font-size:.8rem;color:var(--muted)}
+.item .pill{font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.case{background:var(--sunk);border-radius:10px;padding:12px;font-family:var(--read);line-height:1.9}
+.item .q{font-family:var(--read);font-size:1.15rem;line-height:1.85;font-weight:600}
+.item textarea{width:100%;min-height:120px;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-family:var(--read);font-size:1.02rem;line-height:1.8;background:var(--bg);color:var(--ink)}
+.item textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.mine{background:var(--sunk);border-radius:10px;padding:10px 12px;font-family:var(--read);white-space:pre-wrap;line-height:1.8}
+.mine.empty{color:var(--muted);font-style:italic}
+.model{border-inline-start:4px solid var(--accent);padding-inline-start:12px;font-family:var(--read);line-height:1.9}
+.model ul,.model ol{margin:.3em 0;padding-inline-start:1.2em}
+.model b.t{color:var(--term)} .model b.w{color:var(--warn)}
+.sub{font-size:.78rem;color:var(--muted);font-weight:600;letter-spacing:.02em}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.grade button{min-height:44px;border-radius:10px;background:var(--sunk);font-weight:600;font-size:.88rem}
+.grade button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.score{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.score .big{font-size:2.2rem;font-weight:700;font-variant-numeric:tabular-nums;color:var(--accent)}
+.score .lvl{font-size:1.6rem;font-weight:700;font-family:var(--read)}
+
 @media (min-width:720px){
   .list{grid-template-columns:1fr 1fr}
   .trow.review{grid-column:1/-1}
@@ -210,6 +252,7 @@ function route(){
   let m=h.match(/^t-(p\d+t\d+)-(learn|quiz)$/); if(m) return {v:'topic',id:m[1],mode:m[2]};
   m=h.match(/^t-(p\d+t\d+)$/); if(m) return {v:'topic',id:m[1],mode:null};
   m=h.match(/^r-(p\d+-r\d+)$/); if(m) return {v:'deck',id:m[1]};
+  if(h==='exam') return {v:'exam'};
   return {v:'home'};
 }
 function topbar(html){$('#topbar').innerHTML=html;}
@@ -237,6 +280,11 @@ function renderHome(){
       <span class="meta"><span>مراجعة شاملة</span><span>${s.q}/${s.qt}</span></span><span class="mini"><b style="width:${pct(s.ratio)}"></b></span></span><span class="chev">‹</span></button>`;});
     h+='</div></section>';
   });
+  if(DATA.final){const F=DATA.final, E=S.exam||{};
+    const st=E.submitted?`آخر نتيجة: ${fmt(examScore())} / ${F.total}`:E.start?'اختبار جارٍ: تابِعه':'ابدأ بعد إنهاء المحاور';
+    h+=`<button class="examcard" data-go="exam"><small>الخطوة الأخيرة</small><b>${esc(F.title)}</b>
+      <span class="row"><span>${F.total} درجة</span><span>${F.minutes} دقيقة</span><span>${F.sections.length} أسئلة</span><span>المادة كلها</span></span>
+      <span class="go">${st} ←</span></button>`;}
   h+=`<div class="foot"><button class="link" id="reset">إعادة ضبط التقدم</button></div><div id="confirmbox"></div>`;
   $('#view').innerHTML=h; dock(null); window.scrollTo(0,0);
   $('#reset').onclick=()=>{$('#confirmbox').innerHTML=`<div class="confirm"><span>سيُمسح كل التقدم المحفوظ على هذا الجهاز.</span><div class="row"><button class="btn bad" id="yes">امسح التقدم</button><button class="btn sec" id="no">إلغاء</button></div></div>`;
@@ -336,11 +384,88 @@ function renderDeck(r){
   runQuiz(d.id,d.questions,'#quiz');
 }
 
+/* ---------- final exam ---------- */
+let tick=null;
+const fmt=n=>(Math.round(n*100)/100).toString();
+function examItems(){return DATA.final.sections.flatMap(x=>x.items);}
+function examScore(){const E=S.exam||{}, g=E.grades||{};return examItems().reduce((a,it)=>a+(g[it.id]||0)*it.marks,0);}
+function level(p){return p>=90?'أ':p>=85?'ب+':p>=80?'ب':p>=75?'ج+':p>=70?'ج':'هـ';}
+function remain(){const E=S.exam; return E&&E.start? DATA.final.minutes*60-Math.floor((Date.now()-E.start)/1000):DATA.final.minutes*60;}
+function clock(){const r=remain(), el=$('#timer'); if(!el) return; const a=Math.abs(r), m=Math.floor(a/60), sec=a%60;
+  el.textContent=(r<0?'+':'')+m+':'+String(sec).padStart(2,'0'); el.classList.toggle('low',r<600); el.title=r<0?'انتهى الوقت':'الوقت المتبقي';}
+function renderExam(){
+  const F=DATA.final; S.exam=S.exam||{ans:{},grades:{},sec:0}; const E=S.exam; S.exam.ans=E.ans||{}; E.grades=E.grades||{};
+  if(tick){clearInterval(tick);tick=null;}
+  const back='<button class="back" data-go="home" aria-label="رجوع">→</button>';
+  if(!E.start&&!E.submitted){
+    topbar(back+`<h1>${esc(F.title)}</h1>`);
+    $('#view').innerHTML=`<div class="panel"><h2>${esc(F.title)}</h2>
+      <ul><li>يشمل المادة كلها: ما قبل المنتصف وما بعده.</li><li>المدة ${F.minutes} دقيقة، والمجموع ${F.total} درجة، على نمط الاختبار التجريبي.</li>
+      <li>اكتب إجابتك في الخانات؛ تُحفظ تلقائيًا على هذا الجهاز.</li><li>بعد التسليم تظهر الإجابات النموذجية، وتقيّم كل إجابة: صفر، أو نصف الدرجة، أو كاملة.</li></ul>
+      <table class="marks">${F.sections.map(x=>`<tr><td>${esc(x.title)} · ${esc(x.note||'')}</td><td>${fmt(x.marks)}</td></tr>`).join('')}<tr><td><b>المجموع</b></td><td>${F.total}</td></tr></table></div>`;
+    dock(`<button class="btn pri" id="start">ابدأ الاختبار</button>`);
+    $('#start').onclick=()=>{E.start=Date.now(); E.sec=0; save(); render();};
+    window.scrollTo(0,0); return;
+  }
+  if(!E.submitted){
+    const i=Math.min(E.sec||0,F.sections.length-1), sec=F.sections[i];
+    topbar(back+`<h1>${esc(sec.title)}</h1><span class="timer" id="timer"></span>`);
+    clock(); tick=setInterval(clock,1000);
+    const answered=it=>(E.ans[it.id]||'').trim().length>0;
+    let h=`<div class="secnav">${F.sections.map((x,k)=>`<button class="${k===i?'cur':x.items.every(answered)?'full':''}" data-sec="${k}" aria-label="${esc(x.title)}">${k+1}</button>`).join('')}</div>
+      <div class="sechead"><h2>${esc(sec.title)}</h2><span>${fmt(sec.marks)} درجات · ${esc(sec.note||'')}</span></div>`;
+    sec.items.forEach((it,k)=>{h+=`<div class="item"><div class="lab"><span>${esc(it.label||('الفرع '+(k+1)))}</span><span class="pill">${fmt(it.marks)} د</span></div>
+      ${it.case?`<div class="case">${esc(it.case)}</div>`:''}<div class="q">${esc(it.q)}</div>
+      <label class="sub" for="ans-${it.id}">إجابتك</label><textarea id="ans-${it.id}" data-ans="${it.id}" placeholder="اكتب إجابتك هنا…">${esc(E.ans[it.id]||'')}</textarea></div>`;});
+    h+='<div id="confirmbox"></div>';
+    $('#view').innerHTML=h;
+    document.querySelectorAll('[data-ans]').forEach(t=>t.addEventListener('input',()=>{E.ans[t.dataset.ans]=t.value;save();}));
+    document.querySelectorAll('[data-sec]').forEach(b=>b.onclick=()=>{E.sec=+b.dataset.sec;save();render();});
+    const last=i===F.sections.length-1;
+    dock(`<button class="btn sec narrow" id="prev" ${i===0?'disabled':''} aria-label="السؤال السابق">→</button>`+(last?`<button class="btn pri" id="submit">سلّم الإجابات</button>`:`<button class="btn pri" id="got">السؤال التالي ←</button>`));
+    $('#prev').onclick=()=>{E.sec=Math.max(0,i-1);save();render();};
+    if(!last) $('#got').onclick=()=>{E.sec=i+1;save();render();};
+    else $('#submit').onclick=()=>{const n=examItems().filter(answered).length, tot=examItems().length;
+      $('#confirmbox').innerHTML=`<div class="confirm"><span>أجبت عن ${n} من ${tot} فرعًا. بعد التسليم تظهر الإجابات النموذجية ولا يمكن تعديل إجاباتك.</span><div class="row"><button class="btn pri" id="yes">سلّم الآن</button><button class="btn sec" id="no">أكمل الإجابة</button></div></div>`;
+      $('#confirmbox').scrollIntoView({block:'center'});
+      $('#yes').onclick=()=>{E.submitted=true;E.end=Date.now();save();window.scrollTo(0,0);render();};
+      $('#no').onclick=()=>{$('#confirmbox').innerHTML='';};};
+    window.scrollTo(0,0); return;
+  }
+  // review
+  const score=examScore(), p=score/F.total*100, graded=examItems().filter(it=>E.grades[it.id]!=null).length;
+  topbar(back+`<h1>تصحيح الاختبار</h1><span class="pct">${fmt(score)}/${F.total}</span>`);
+  const mins=E.end&&E.start?Math.round((E.end-E.start)/60000):null;
+  let h=`<div class="panel"><div class="score"><div><div class="sub">درجتك (تقييمك الذاتي)</div><div class="big" id="sc">${fmt(score)} / ${F.total}</div></div>
+    <div style="text-align:end"><div class="sub">التقدير</div><div class="lvl" id="lv">${level(p)}</div></div></div>
+    <div class="mini"><b id="scbar" style="width:${p}%"></b></div>
+    <div class="sub">صحّحت ${graded} من ${examItems().length} فرعًا${mins!=null?` · استغرقت ${mins} دقيقة`:''} · النجاح في مساقات الماجستير بتقدير ج+ (75%) فأعلى</div></div>`;
+  F.sections.forEach(sec=>{h+=`<div class="sechead" style="margin-top:20px"><h2>${esc(sec.title)}</h2><span>${fmt(sec.marks)} درجات</span></div>`;
+    sec.items.forEach((it,k)=>{const mine=(E.ans[it.id]||'').trim(), g=E.grades[it.id];
+      h+=`<div class="item"><div class="lab"><span>${esc(it.label||('الفرع '+(k+1)))}</span><span class="pill">${fmt(it.marks)} د</span></div>
+      ${it.case?`<div class="case">${esc(it.case)}</div>`:''}<div class="q">${esc(it.q)}</div>
+      <div class="sub">إجابتك</div><div class="mine ${mine?'':'empty'}">${mine?esc(mine):'لم تُجب عن هذا الفرع'}</div>
+      <div class="sub">الإجابة النموذجية</div><div class="model">${it.a}</div>
+      <div class="grade" role="group" aria-label="قيّم إجابتك">${[[0,'صفر'],[0.5,'نصف ('+fmt(it.marks/2)+')'],[1,'كاملة ('+fmt(it.marks)+')']].map(([v,l])=>`<button data-g="${it.id}" data-v="${v}" aria-pressed="${g===v}">${l}</button>`).join('')}</div></div>`;});});
+  h+='<div id="confirmbox"></div>';
+  $('#view').innerHTML=h;
+  document.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{E.grades[b.dataset.g]=+b.dataset.v;save();
+    document.querySelectorAll(`[data-g="${b.dataset.g}"]`).forEach(x=>x.setAttribute('aria-pressed',x===b));
+    const sc=examScore(), pp=sc/F.total*100; $('#sc').textContent=fmt(sc)+' / '+F.total; $('#lv').textContent=level(pp); $('#scbar').style.width=pp+'%';
+    const tp=document.querySelector('.top .pct'); if(tp) tp.textContent=fmt(sc)+'/'+F.total;});
+  dock(`<button class="btn sec" id="redo">أعد الاختبار</button><button class="btn pri" data-go="home">الرئيسية</button>`);
+  $('#redo').onclick=()=>{$('#confirmbox').innerHTML=`<div class="confirm"><span>ستُمسح إجاباتك وتقييمك لهذا الاختبار.</span><div class="row"><button class="btn bad" id="yes">ابدأ من جديد</button><button class="btn sec" id="no">إلغاء</button></div></div>`;
+    $('#confirmbox').scrollIntoView({block:'center'});
+    $('#yes').onclick=()=>{S.exam={ans:{},grades:{},sec:0};save();window.scrollTo(0,0);render();}; $('#no').onclick=()=>{$('#confirmbox').innerHTML='';};};
+}
+
 function render(){
   if(!DATA) return;
+  if(tick){clearInterval(tick);tick=null;}
   const r=route();
   if(r.v!=='topic'&&r.v!=='deck') qSession=null;
   if(r.v==='topic'){ if(qSession&&qSession.id!==r.id) qSession=null; if(r.mode==='learn') qSession=null; renderTopic(r);}
+  else if(r.v==='exam'){ qSession=null; renderExam(); }
   else if(r.v==='deck'){ if(qSession&&qSession.id!==r.id) qSession=null; renderDeck(r);}
   else renderHome();
   const th=$('#theme'); if(th) th.onclick=toggleTheme;
